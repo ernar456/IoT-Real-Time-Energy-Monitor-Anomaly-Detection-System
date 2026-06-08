@@ -1,0 +1,23 @@
+# === Data & Outputs / Базы данных и отчеты ===
+*.csv
+*.html
+*.json
+!config.json
+
+# === ML Models / Файлы обученных моделей ===
+*.joblib
+*.pkl
+
+# === Python Environment / Кэш и виртуальные среды ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# === IDE Settings / Настройки сред разработки ===
+.idea/
+.vscode/
+*.swp

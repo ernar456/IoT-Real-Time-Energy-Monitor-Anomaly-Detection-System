@@ -1,0 +1,13 @@
+{
+    "data_days": 30,
+    "anomaly_count": 15,
+    "output_file": "power_consumption_data.csv",
+    "spike_range": [30, 50],
+    "drop_range": [30, 40],
+    "model_random_state": 42,
+    "results_file": "detection_results.csv",
+    "rolling_window": 4,
+    "telegram_token": "8817372543:AAHeMaP6uMOFcjTeHs2Gg8eEDTGwO6gL-iA",
+    "telegram_chat_id": "1677408405",
+    "prediction_threshold": 15.0
+}
